@@ -35,3 +35,6 @@ GitHub를 이용한 협업 연습 저장소의 위키입니다!
 [테스트 링크](https://github.com/wizplan/git_test)
 
 [미생성된 문서](https://github.com/wizplan/git_test/wiki/미생성된 문서)
+
+[[미생성된 문서1]]
+
